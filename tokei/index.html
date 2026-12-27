@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>時計の読み方 練習とプリント（無料・登録なし）何時・何時半・何分</title><meta name="description" content="ブラウザですぐ始められる、時計の読み方の練習です。何時、何時半、5分ずつ、1分ずつの4段階。まちがえた時は、短い針と長い針のどちらを読みちがえたかを絵で見せます。答えつきのA4プリントも印刷できます。年長から小学生向け。"><link rel="canonical" href="https://kuni29.github.io/kagiho/tokei/"><meta name="theme-color" content="#0F7B6C"><meta name="format-detection" content="telephone=no">
+<meta property="og:type" content="website"><meta property="og:url" content="https://kuni29.github.io/kagiho/tokei/"><meta property="og:title" content="時計の読み方 練習とプリント（無料・登録なし）何時・何時半・何分"><meta property="og:description" content="ブラウザですぐ始められる、時計の読み方の練習です。何時、何時半、5分ずつ、1分ずつの4段階。まちがえた時は、短い針と長い針のどちらを読みちがえたかを絵で見せます。答えつきのA4プリントも印刷できます。年長から小学生向け。"><meta property="og:image" content="https://kuni29.github.io/kagiho/files/kagiho-card-1200x630.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.webp"><style>@font-face{font-family:ZM;src:url(fonts/zm.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--fill:#0F7B6C;--deep:#0A5C51;--pale:#D7F3EC;--ink:#18302C;--txt:#0B5F53;--sub:#45615B;--line:#C5DDD7;--bg:#FBFEFD;--key:#F6B933;--keyink:#3D2A00;color-scheme:light}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.9 "Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic",sans-serif;overflow-wrap:anywhere;line-break:strict}
+h1,h2,h3,p,ol,dl,dd,figure{margin:0;padding:0}img{max-width:100%;height:auto;display:block}
+h1,h2,h3,.btn,dt,.who,tbody th{font-family:ZM,"Hiragino Maru Gothic ProN",sans-serif;font-weight:700}
+a{color:var(--txt);text-underline-offset:.22em}:focus-visible{outline:3px solid var(--fill);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:12px;background:var(--bg);padding:10px 16px;z-index:9}
+.wrap{width:min(760px,100% - 40px);margin-inline:auto}
+.teal{background:var(--fill);color:#FBFEFD;padding:18px 0 48px}.teal a{color:#FBFEFD}.teal :focus-visible{outline-color:var(--key)}
+.who{display:flex;align-items:center;gap:10px;font-size:18px}.who img{border-radius:9px}.who a{padding:8px 0}
+h1{font-size:min(8.3vw,50px);line-height:1.32;letter-spacing:-.02em;margin:26px 0 18px}h1 span{display:block;white-space:nowrap}
+section{padding-top:clamp(48px,7vw,76px)}section p+p{margin-top:14px}
+h2{font-size:clamp(24px,3.6vw,33px);line-height:1.4;color:var(--txt);margin-bottom:12px;word-break:auto-phrase;text-wrap:balance}
+h3{font-size:18px;line-height:1.5;color:var(--txt);margin:22px 0 4px}
+@supports(word-break:auto-phrase){p,li,dd,td,tbody th,figcaption{word-break:auto-phrase}}
+table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.65}thead th{font-size:14px;color:var(--sub);text-align:left;padding:6px 14px 6px 0}
+tbody tr{border-top:1px solid var(--line)}tbody tr:last-child{border-bottom:1px solid var(--line)}tbody th,td{text-align:left;vertical-align:top;padding:16px 14px 16px 0}tbody th{width:32%;color:var(--ink);font-size:17px;line-height:1.5}
+ol{list-style:none;counter-reset:n;display:grid;gap:12px;margin:18px 0}ol li{counter-increment:n;position:relative;padding:2px 0 0 46px;min-height:34px;line-height:1.75}
+ol li:before{content:counter(n);position:absolute;left:0;top:0;width:33px;height:33px;display:grid;place-items:center;border-radius:11px;background:var(--key);color:var(--keyink);font:700 17px/1 ZM,sans-serif}
+.src{margin-top:16px;font-size:15px;color:var(--sub);line-height:1.8}
+.shots{display:grid;align-items:start;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);gap:20px;margin:22px 0}.shots img{width:100%;border-radius:22px;border:1px solid var(--line)}figcaption{font-size:14px;line-height:1.6;color:var(--sub);margin-top:8px}
+.go{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:54px;padding:12px 28px;border-radius:16px;background:var(--fill);color:#FBFEFD;font-size:18px;text-decoration:none;box-shadow:0 4px 0 var(--deep);touch-action:manipulation}.btn:hover{background:var(--deep)}.btn:active{transform:translateY(4px);box-shadow:none}
+dt{font-size:18px;color:var(--txt);margin-top:22px}
+footer{margin-top:80px;padding:28px 0 60px;border-top:1px solid var(--line);font-size:14px;line-height:1.8;color:var(--sub);display:grid;gap:10px}footer nav{display:flex;flex-wrap:wrap;gap:0 24px}footer nav a{padding:9px 0}
+@media(max-width:640px){thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}tbody tr,tbody th,td{display:block;width:auto}tbody tr{padding:16px 0}tbody th,td{padding:0}tbody th{margin-bottom:6px;width:auto}td{display:grid;grid-template-columns:7em 1fr;gap:10px}td:before{content:attr(data-l);color:var(--sub);font-size:14px;line-height:1.9}}
+
+.wide{width:min(1040px,100% - 40px)}.teal{padding-bottom:34px}h1{margin:16px 0 12px}
+button{font:inherit;color:inherit;border:0;cursor:pointer;touch-action:manipulation}
+.play{padding-top:28px;scroll-margin-top:0}fieldset{border:0;margin:0;padding:0;min-width:0}
+legend,.q,.chip,.opts button,.say,.now,.ghost,.btn,.turn label{font-family:ZM,"Hiragino Maru Gothic ProN",sans-serif;font-weight:700}
+legend{padding:0;margin-bottom:8px;font-size:18px;color:var(--txt)}
+.chips{display:grid;gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.chip{position:relative;display:grid;place-items:center;min-height:56px;padding:6px 4px;border-radius:14px;background:#EDF5F3;text-align:center;line-height:1.35;font-size:17px;cursor:pointer;touch-action:manipulation}.chip small{display:block;font-size:14px;color:var(--sub);font-weight:700}
+.chip input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}.chip:hover{background:var(--pale)}.chip:has(:checked){background:var(--fill);color:#FBFEFD}.chip:has(:checked) small{color:#D7F3EC}.chip:has(:focus-visible){outline:3px solid var(--fill);outline-offset:3px}
+.board{display:grid;gap:14px;margin-top:22px}.face svg,.turn svg{display:block;width:100%;max-width:300px;margin:auto}
+svg .n{font:700 19px ZM,"Hiragino Maru Gothic ProN",sans-serif;text-anchor:middle;fill:#18302C;stroke:#fff;stroke-width:4px;paint-order:stroke}svg .m{font:700 13px ZM,sans-serif;text-anchor:middle;fill:#0B5F53}
+.dots{display:flex;gap:8px;justify-content:center;margin:0;min-height:14px}.dots li{width:14px;height:14px;min-height:0;padding:0;border-radius:50%;border:2px solid var(--fill)}.dots li:before{content:none}.dots .g{background:var(--fill)}.dots .n{background:var(--key);border-color:var(--key)}.dots .c{box-shadow:0 0 0 4px var(--pale)}
+.q{text-align:center;margin:10px 0 12px;font-size:25px;color:var(--ink)}
+.opts{display:grid;gap:10px}.opts button{min-height:58px;border-radius:16px;background:#fff;border:2px solid var(--line);border-bottom-width:5px;font-size:22px;color:var(--ink)}.opts button:hover:enabled{border-color:var(--fill)}
+.opts .ok{background:var(--fill);border-color:var(--deep);color:#FBFEFD}.opts .ng{background:#FDEBD3;border-color:var(--key)}.opts button:disabled{cursor:default}
+.say{font-size:18px;line-height:1.7;margin-top:14px;word-break:auto-phrase}.say p+p{margin-top:6px}.w{display:inline-block}.say .big{font-size:22px;color:var(--txt)}
+.acts{display:flex;gap:12px;margin-top:16px}.ghost{min-height:54px;padding:10px 24px;border-radius:16px;background:#EDF5F3;color:var(--txt);font-size:18px}.ghost:hover{background:var(--pale)}[hidden]{display:none!important}
+.res{display:flex;align-items:center;gap:16px;font-size:22px}.res b{font-size:44px;line-height:1;color:var(--txt)}.pa{font:16px/1.8 "Hiragino Sans","Noto Sans JP",sans-serif;margin-top:14px}.pa b{display:block;color:var(--txt)}
+.turn{display:grid;gap:14px;margin-top:20px}.now{font-size:34px;line-height:1.3;color:var(--txt);text-align:center;font-variant-numeric:tabular-nums}.turn label{display:block;font-size:17px;margin-top:4px}
+#paper{display:none}.hint{margin-top:18px;font-size:15px;line-height:1.75;color:var(--sub)}input[type=range]{width:100%;height:48px;margin:0;accent-color:var(--fill);cursor:pointer}dd+dt{margin-top:22px}
+@media(min-width:760px){.chips{grid-template-columns:repeat(4,minmax(0,1fr))}.board{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start;min-height:520px}.face svg{max-width:440px}.dots,.q{justify-content:start;text-align:left}.turn{grid-template-columns:300px 1fr;gap:40px;align-items:center}.now{text-align:left}}
+@media(max-width:759px){.teal{padding:10px 0 20px}h1{font-size:30px;margin:6px 0 8px}h1 span{display:inline-block;margin-right:.3em}.lead{font-size:15px;line-height:1.7}.play{padding-top:16px}.face svg{max-width:min(270px,34vh)}.chip{min-height:52px;font-size:16px}.chips{gap:6px;grid-template-columns:repeat(4,minmax(0,1fr))}.chip small{font-size:12px}.chip span{white-space:nowrap}.chip{font-size:min(3.95vw,16px)}.opts{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.opts button{min-height:64px;padding:4px 0;font-size:min(4.5vw,20px);white-space:nowrap}.say{font-size:17px;line-height:1.6;margin-top:10px}.acts{margin-top:12px}.q{margin:6px 0 10px}.board{margin-top:12px;gap:8px}}
+@page{size:A4 portrait;margin:0}
+@media print{body{background:#fff}.skip,body>header,main>.wrap,body>footer{display:none!important}
+#paper{display:block;font-family:ZM,"Hiragino Maru Gothic ProN",sans-serif;font-weight:700;color:#18302C}
+.a4{width:210mm;height:296mm;padding:12mm 13mm 9mm;display:flex;flex-direction:column;overflow:hidden;break-after:page;-webkit-print-color-adjust:exact;print-color-adjust:exact}.a4:last-child{break-after:auto}
+.a4 header{display:flex;align-items:end;gap:6mm;border-bottom:.8mm solid var(--fill);padding-bottom:3mm}.a4 h2{font-size:23pt;line-height:1.2;margin:0;white-space:nowrap}.a4 header p{font-size:12pt;line-height:1.4;margin:0;color:var(--sub)}.a4 .nm{margin-left:auto;width:66mm;border-bottom:.3mm solid var(--sub);color:var(--ink)}
+.a4 ol{flex:1;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(4,1fr);gap:0 7mm;margin:4mm 0 0}.a4 li{padding:0;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center}.a4 li:before{left:0;top:3mm;width:7mm;height:7mm;border-radius:2mm;font-size:11pt}
+.a4 svg{width:44mm;height:44mm}.a4 li p{font-size:15pt;line-height:1.2;margin:3mm 0 0;white-space:nowrap}.a4 i{display:inline-block;width:14mm;height:8mm;border-bottom:.3mm solid var(--sub);margin:0 1mm;vertical-align:baseline}.a4 i.l{width:36mm}
+.a4 footer{margin:0;padding:2mm 0 0;border:0;display:block;font:400 8.5pt/1.4 "Hiragino Sans",sans-serif;color:var(--sub)}}
+</style></head><body><a class="skip" href="#play">れんしゅうへ移動</a>
+<header class="teal"><div class="wrap wide"><p class="who"><img src="img/icon.webp" alt="" width="36" height="36"><a href="../ouchi/">カギホー</a></p>
+<h1><span>時計の読み方</span><span>その場で練習</span></h1>
+<p class="lead">1回5問。まちがえたら、どちらの針を読みちがえたかを絵で見せます。無料で、登録は要りません。答えは、どこにも送りません。</p></div></header>
+<main><div class="wrap wide play" id="play">
+<fieldset class="lv"><legend>どれに する？</legend><div class="chips"><label class="chip"><input type="radio" name="lv" value="0" checked><span>なんじ<small>3じ</small></span></label><label class="chip"><input type="radio" name="lv" value="1"><span>はん<small>3じはん</small></span></label><label class="chip"><input type="radio" name="lv" value="2"><span>5ふんずつ<small>3じ25ふん</small></span></label><label class="chip"><input type="radio" name="lv" value="3"><span>1ぷんずつ<small>3じ27ふん</small></span></label></div></fieldset>
+<div class="board"><div class="face"><svg id="clock" viewBox="-124 -124 248 248" role="img" aria-label="とけい"></svg></div>
+<div class="ans"><ol class="dots" id="dots" aria-hidden="true"></ol><h2 class="q" id="q"></h2><div class="opts" id="opts"></div>
+<div class="say" id="say" aria-live="polite"></div><p class="acts"><button type="button" class="ghost" id="hint">ヒント</button><button type="button" class="btn" id="next" hidden>つぎへ</button></p></div></div>
+<noscript><p>練習には JavaScript が要ります。ブラウザの設定でオンにしてください。</p></noscript></div>
+<div class="wrap"><section id="purinto"><h2>プリントで練習する</h2><p>上で選んだ段階の時計を、12問ならべた A4 のプリントにします。2枚目が答えです。押すたびに、ちがう問題になります。学校や園でも、自由に印刷して配れます。</p>
+<p class="go"><button type="button" class="btn" id="print">プリントを作って印刷する</button><span id="plv"></span></p>
+<p class="hint">プリンタが無い時は、印刷の画面で PDF にすると、お店のプリントでも出せます。LINE などの中で開いていてボタンが動かない時は、Safari か Chrome で開き直してください。</p></section></div>
+<div id="paper" aria-hidden="true"></div>
+<div class="wrap">
+<section><h2>はりを うごかして みよう</h2><p>つまみを動かすと、長い針が1周する間に、短い針がとなりの数字まで少しずつ進みます。2本がつながって動くことが分かると、「何時台か」を読みちがえにくくなります。</p>
+<div class="turn"><svg id="toy" viewBox="-124 -124 248 248" role="img" aria-label="うごかす とけい"></svg><div><p class="now" id="now"></p><label for="r">じかんを うごかす</label><input type="range" id="r" min="0" max="719" step="5" value="480"></div></div></section>
+<section><h2>つまずきやすい所と、声のかけ方</h2>
+<dl><dt>短い針が、数字と数字の間にある</dt><dd>2時50分を「3時50分」と読むまちがいです。短い針はほとんど3に見えます。「3時になった？ まだ？」と聞いて、まだなら2時台、と決めます。文部科学省の解説にも、「8時は過ぎたけれど、まだ9時にはなっていない」と考える例がのっています。</dd>
+<dt>長い針の4を「4分」と読む</dt><dd>長い針は、数字を5とびで数えます。1で5、2で10、3で15、4で20。5とびの数え方は、1年生の算数でも出てきます。先に「5、10、15、20」と声に出して言えるようにすると、時計が読みやすくなります。</dd>
+<dt>2本の針を逆に読む</dt><dd>先に短い針だけを見て「何時」を言い、そのあとで長い針を見て「何分」を言います。いつも同じ順番にします。</dd></dl></section>
+<section><h2>何年生で習うか</h2>
+<table><thead><tr><th>学年</th><th>習うこと</th><th>この練習では</th></tr></thead><tbody>
+<tr><th scope="row">小学1年生</th><td data-l="習うこと">時計を見て、何時、何分を読む</td><td data-l="この練習では">「なんじ」から順に。1分ずつまで</td></tr>
+<tr><th scope="row">小学2年生</th><td data-l="習うこと">1時間は60分、1日は24時間。午前と午後</td><td data-l="この練習では">読むのがあやしい時の、おさらいに</td></tr>
+<tr><th scope="row">小学3年生</th><td data-l="習うこと">秒。何分後の時刻や、かかった時間を求める</td><td data-l="この練習では">「1ぷんずつ」がすぐ読めるかを確かめる</td></tr></tbody></table>
+<p class="src">もとにした資料: <a href="https://www.mext.go.jp/content/20211102-mxt_kyoiku02-100002607_04.pdf">文部科学省 小学校学習指導要領解説 算数編（PDF）</a>。声のかけ方は、これをもとに作者がまとめました。</p></section>
+<section><h2>続けるなら、動画の前に1問ずつ</h2>
+<p>時計は、毎日少しずつ読むほうが身につきます。このページの作者が作っている「カギホー」は、決めた時間になると動画のアプリが止まり、時計、計算、ひらがななどの問題が出るアプリです。解けると、続きが見られます。3歳から小学6年生までが対象で、時計の問題は年長から出ます。</p>
+<p>iPhone と iPad で使えます。はじめの7日間は無料で、終わっても自動で課金されません。続ける時だけ、年額 4,800円か買い切り 9,800円（どちらも税込）を選びます。年額は、解約するまで1年ごとに自動で更新されます。</p>
+<p class="go"><a class="btn" href="https://apps.apple.com/jp/app/id6838252100">App Store で見る</a><a href="../ouchi/">どんなアプリかを読む</a></p></section>
+</div></main>
+<footer class="wrap"><nav><a href="../yakusoku/">印刷できる約束の表</a><a href="../jikan/">子どもの YouTube に時間の区切りをつける4つの方法</a><a href="../ouchi/">カギホーの紹介</a></nav><p>カギホー / noct（個人開発）</p><p>iPhone、iPad、App Store は Apple Inc. の商標です。YouTube は Google LLC の商標です。</p></footer><script>
+const $=i=>document.getElementById(i),rnd=n=>Math.floor(Math.random()*n),pick=a=>a[rnd(a.length)];
+const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=rnd(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
+const H=h=>(h+11)%12+1,fun=m=>m+([1,3,4,6,8,0].includes(m%10)?'ぷん':'ふん');
+const say=(h,m,l)=>h+'じ'+(m==0?'':l==1&&m==30?'はん':fun(m)),pt=(r,a)=>{a=a*Math.PI/180;return (r*Math.sin(a)).toFixed(1)+' '+(-r*Math.cos(a)).toFixed(1)};
+// 時計の絵。show は説明の絵（s: 短い針のいる所、l: 長い針の5とび）
+function face(h,m,show={}){
+ let s='<circle r="94" fill="#fff" stroke="#18302C" stroke-width="4"/>';
+ const hh=h%12;
+ if(show.s&&m)s+=`<path d="M0 0L${pt(91,hh*30)}A91 91 0 0 1 ${pt(91,hh*30+30)}Z" fill="#F6B933" fill-opacity=".45"/>`;
+ for(let i=0;i<60;i++){const b=i%5==0;s+=`<path d="M${pt(b?83:87,i*6)}L${pt(91,i*6)}" stroke="${b?'#18302C':'#6D8580'}" stroke-width="${b?3:1.5}" stroke-linecap="round"/>`}
+ if(show.l)for(let i=1;i*5<=m;i++){const[x,y]=pt(110,i*30).split(' ');s+=`<text x="${x}" y="${y}" dy=".36em" class="m">${i*5}</text>`}
+ s+=`<path d="M0 0L${pt(46,hh*30+m/2)}" stroke="#18302C" stroke-width="10" stroke-linecap="round"/><path d="M0 0L${pt(80,m*6)}" stroke="#0F7B6C" stroke-width="5.5" stroke-linecap="round"/><circle r="7" fill="#18302C"/>`;
+ for(let i=1;i<=12;i++){const[x,y]=pt(69,i*30).split(' ');s+=`<text x="${x}" y="${y}" dy=".36em" class="n">${i}</text>`}
+ return s}
+const ph=t=>t.split(' ').map(x=>`<span class="w">${x}</span>`).join(' '),calm=matchMedia('(prefers-reduced-motion:reduce)');
+function see(){if(innerWidth>759)return;const b=document.querySelector('.board'),t=b.getBoundingClientRect().top;if(t<0||t>60)scrollTo({top:t+scrollY-8,behavior:calm.matches?'auto':'smooth'})}
+const N=5;let lv=0,i=0,now,miss,done=[],last='';
+function make(){
+ let h,m,k;do{h=1+rnd(12);m=lv==0?0:lv==1?pick([0,30,30]):lv==2?5*(1+rnd(11)):1+rnd(59);k=h+':'+m}while(k==last||(lv==3&&m%5==0));last=k;
+ const up=H(h+1),dn=H(h-1),near=m>=30?up:pick([up,dn]);let w;
+ if(m==0)w=lv==0?[['s',up,0],['s',dn,0],['s',H(h+pick([2,-2])),0],['x',12,h%12*5]].filter(x=>x[1]!=12||x[0]=='s'):[['s',up,0],['s',dn,0],['l',h,30]];
+ else if(lv==1)w=[['s',up,30],['s',dn,30],['l',h,0]];
+ else{const mm=pick([-10,-5,5,10].map(d=>m+d).filter(x=>x>0&&x<60));w=[['s',near,m],['l',h,mm],['b',near,mm]];const xh=Math.round(m/5)||12,xm=h%12*5;if(xm&&(xh!=h||xm!=m))w.push(['x',xh,xm])}
+ const seen=new Set([say(h,m,lv)]),out=[];for(const o of mix(w)){const t=say(o[1],o[2],lv);if(!seen.has(t)&&out.length<2){seen.add(t);out.push([o[0],t])}}
+ return{h,m,opts:mix([['ok',say(h,m,lv)],...out])}}
+function why(t){const{h,m}=now,a=[];
+ const S=m==0?`みじかい はりは ${h}を さして いるよ。だから ${h}じ。`:`みじかい はりは ${h}と ${H(h+1)}の あいだ。まだ ${H(h+1)}じに なって いないから、${h}じ。`;
+ const q=Math.floor(m/5),r=m%5;
+ const G=m==0?'ながい はりが 12の ときは「ちょうど」。':lv==1?'ながい はりが 6の ときは「はん」。':`ながい はりは ${q?`${q}で ${q*5}`:'12から'}${r?`、あと ${r}めもり`:''}。だから ${fun(m)}。`;
+ if(t!='l')a.push(S);if(t!='s')a.push(G);return a.map(x=>`<p>${ph(x)}</p>`).join('')}
+function draw(){$('dots').innerHTML=Array.from({length:N},(_,k)=>`<li class="${k<done.length?(done[k]=='ok'?'g':'n'):k==i?'c':''}"></li>`).join('')}
+function ask(){now=make();miss=null;$('clock').innerHTML=face(now.h,now.m);$('clock').setAttribute('aria-label',`とけい。みじかい はりは ${now.m?now.h+'と '+H(now.h+1)+'の あいだ':now.h}、ながい はりは ${now.m%5?'12から '+now.m+'めもり':now.m/5||12}`);
+ $('q').textContent=lv>1?'いま なんじ なんぷん？':'いま なんじ？';$('say').innerHTML='';$('next').hidden=true;$('hint').hidden=false;
+ $('opts').innerHTML='';for(const[t,s]of now.opts){const b=document.createElement('button');b.type='button';b.textContent=s;b.dataset.t=t;b.onclick=()=>answer(b);$('opts').append(b)}draw()}
+function answer(b){const t=b.dataset.t;done.push(t);for(const x of $('opts').children){x.disabled=true;if(x.dataset.t=='ok')x.classList.add('ok')}
+ if(t!='ok')b.classList.add('ng');
+ $('say').innerHTML=t=='ok'?'<p class="big">せいかい！</p>':`<p class="big">おしい！ こたえは <span class="w">${say(now.h,now.m,lv)}</span></p>`+why(t);
+ if(t!='ok')$('clock').innerHTML=face(now.h,now.m,{s:t!='l',l:t!='s'&&lv>1});
+ $('hint').hidden=true;$('next').hidden=false;$('next').textContent=done.length<N?'つぎへ':'けっかを みる';draw();$('next').focus({preventScroll:true});see()}
+const TIP={s:'短い針を、となりの数字で読むことが多いようです。下の「はりを うごかして みよう」で、8時から9時までゆっくり動かして見せてください。',l:'長い針の読みちがいが多いようです。時計から離れて、「5、10、15」と55まで声に出して数える練習が効きます。',x:'短い針と長い針を、逆に読むことがあるようです。先に短い針だけを見て「何時」を言う、と順番を決めてください。'};
+function end(){const g=done.filter(x=>x=='ok').length,c={s:0,l:0,x:0};for(const t of done){if(t=='b'){c.s++;c.l++}else if(t!='ok')c[t]++}
+ const top=Object.entries(c).sort((a,b)=>b[1]-a[1])[0],nx=g==N&&lv<3;
+ $('q').textContent=`${N}もん できたね！`;$('opts').innerHTML='';
+ $('say').innerHTML=`<p class="res"><img src="img/${g>=N-1?'owl-nikkori':'owl-ganbare'}.svg" alt="" width="84" height="84"><span>せいかいは <b>${g}</b>もん</span></p><p class="pa"><b>おうちの方へ</b>${g==N?(lv<3?'全部読めました。次の段階に進めます。':'1分ずつまで、全部読めました。くらしの中で「あと何分？」と聞いてみてください。'):TIP[top[0]]}</p>`;
+ $('hint').hidden=true;$('next').hidden=false;$('next').textContent=nx?'つぎの だんかいへ':'もう 5もん';i=-1;$('dots').innerHTML='';$('next').focus({preventScroll:true})
+ $('next').dataset.up=nx?1:''}
+function start(){i=0;done=[];ask()}
+$('next').onclick=()=>{if(i<0){if($('next').dataset.up){lv++;document.querySelector(`[name=lv][value="${lv}"]`).checked=true;lvl()}start()}else if(done.length<N){i++;ask();see()}else{end();see()}};
+$('hint').onclick=()=>{$('clock').innerHTML=face(now.h,now.m,{s:1,l:lv>1});$('say').innerHTML=[now.m?`みじかい はりは、 きいろの なかに いるよ。 ${H(now.h+1)}じに なった？ まだ？`:'さきに、 みじかい はりを よもう。',lv>1?'ながい はりは、 5、10、15と かぞえよう。':lv==1?`ながい はりは、 ${now.m?'6':'12'}に あるね。`:''].filter(Boolean).map(x=>`<p>${ph(x)}</p>`).join('');see()};
+document.querySelectorAll('[name=lv]').forEach(r=>r.onchange=()=>{lv=+r.value;start();lvl();see()});
+const LN=['なんじ','なんじ・なんじはん','5ふんずつ','1ぷんずつ'];
+function sheet(){const q=[],seen=new Set();while(q.length<12){const x=make(),k=x.h+':'+x.m;if(!seen.has(k)){seen.add(k);q.push(x)}}
+ const pg=ans=>`<section class="a4"><header><h2>${ans?'こたえ':'とけいを よもう'}</h2><p>${LN[lv]}</p>${ans?'':'<p class="nm">なまえ</p>'}</header><ol>${q.map(x=>`<li><svg viewBox="-98 -98 196 196">${face(x.h,x.m)}</svg><p>${ans?say(x.h,x.m,lv):lv?'':'<i></i>じ'}${!ans&&lv?(lv==1?'<i class="l"></i>':'<i></i>じ<i></i>ふん'):''}</p></li>`).join('')}</ol><footer>${ans?'':'まちがえた 時の 考え方と、画面で できる 練習: '}kuni29.github.io/kagiho/tokei　カギホー</footer></section>`;
+ $('paper').innerHTML=pg(0)+pg(1)}
+const lvl=()=>{$('plv').textContent='いまの段階: '+LN[lv]};
+$('print').onclick=()=>{const k=last;sheet();last=k;window.print()};
+function toy(){const v=+$('r').value,h=Math.floor(v/60)||12,m=v%60;$('toy').innerHTML=face(h,m,{s:1,l:1});const t=say(h,m,2);$('now').textContent=t;$('r').setAttribute('aria-valuetext',t)}
+$('r').oninput=toy;toy();lv=+document.querySelector('[name=lv]:checked').value;start();lvl();
+</script></body></html>

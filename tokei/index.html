@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>時計の読み方 練習とプリント（無料・登録なし）何時・何時半・何分</title><meta name="description" content="ブラウザですぐ始められる、時計の読み方の練習です。何時、何時半、5分ずつ、1分ずつの4段階。まちがえた時は、短い針と長い針のどちらを読みちがえたかを絵で見せます。答えつきのA4プリントも印刷できます。年長から小学生向け。"><link rel="canonical" href="https://kuni29.github.io/kagiho/tokei/"><meta name="theme-color" content="#0F7B6C"><meta name="format-detection" content="telephone=no">
-<meta property="og:type" content="website"><meta property="og:url" content="https://kuni29.github.io/kagiho/tokei/"><meta property="og:title" content="時計の読み方 練習とプリント（無料・登録なし）何時・何時半・何分"><meta property="og:description" content="ブラウザですぐ始められる、時計の読み方の練習です。何時、何時半、5分ずつ、1分ずつの4段階。まちがえた時は、短い針と長い針のどちらを読みちがえたかを絵で見せます。答えつきのA4プリントも印刷できます。年長から小学生向け。"><meta property="og:image" content="https://kuni29.github.io/kagiho/files/kagiho-card-1200x630.png"><meta name="twitter:card" content="summary_large_image">
+<title>時計の読み方 練習とプリント（無料・登録なし）何時・何時半・何分</title><meta name="description" content="ブラウザですぐ始められる、時計の読み方の練習です。何時、何時半、5分ずつ、1分ずつの4段階。まちがえた時は、短い針と長い針のどちらを読みちがえたかを絵で見せます。答えつきのA4プリントも印刷できます。年長から小学生向け。"><link rel="canonical" href="https://kagiho.noctapps.com/tokei/"><meta name="theme-color" content="#0F7B6C"><meta name="format-detection" content="telephone=no">
+<meta property="og:type" content="website"><meta property="og:url" content="https://kagiho.noctapps.com/tokei/"><meta property="og:title" content="時計の読み方 練習とプリント（無料・登録なし）何時・何時半・何分"><meta property="og:description" content="ブラウザですぐ始められる、時計の読み方の練習です。何時、何時半、5分ずつ、1分ずつの4段階。まちがえた時は、短い針と長い針のどちらを読みちがえたかを絵で見せます。答えつきのA4プリントも印刷できます。年長から小学生向け。"><meta property="og:image" content="https://kagiho.noctapps.com/files/kagiho-card-1200x630.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/icon.webp"><style>@font-face{font-family:ZM;src:url(fonts/zm.woff2) format("woff2");font-weight:700;font-display:swap}
 :root{--fill:#0F7B6C;--deep:#0A5C51;--pale:#D7F3EC;--ink:#18302C;--txt:#0B5F53;--sub:#45615B;--line:#C5DDD7;--bg:#FBFEFD;--key:#F6B933;--keyink:#3D2A00;color-scheme:light}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-padding-top:16px}
@@ -144,7 +144,7 @@ $('hint').onclick=()=>{$('clock').innerHTML=face(now.h,now.m,{s:1,l:lv>1});$('sa
 document.querySelectorAll('[name=lv]').forEach(r=>r.onchange=()=>{lv=+r.value;start();lvl();see()});
 const LN=['なんじ','なんじ・なんじはん','5ふんずつ','1ぷんずつ'];
 function sheet(){const q=[],seen=new Set();while(q.length<12){const x=make(),k=x.h+':'+x.m;if(!seen.has(k)){seen.add(k);q.push(x)}}
- const pg=ans=>`<section class="a4"><header><h2>${ans?'こたえ':'とけいを よもう'}</h2><p>${LN[lv]}</p>${ans?'':'<p class="nm">なまえ</p>'}</header><ol>${q.map(x=>`<li><svg viewBox="-98 -98 196 196">${face(x.h,x.m)}</svg><p>${ans?say(x.h,x.m,lv):lv?'':'<i></i>じ'}${!ans&&lv?(lv==1?'<i class="l"></i>':'<i></i>じ<i></i>ふん'):''}</p></li>`).join('')}</ol><footer>${ans?'':'まちがえた 時の 考え方と、画面で できる 練習: '}kuni29.github.io/kagiho/tokei　カギホー</footer></section>`;
+ const pg=ans=>`<section class="a4"><header><h2>${ans?'こたえ':'とけいを よもう'}</h2><p>${LN[lv]}</p>${ans?'':'<p class="nm">なまえ</p>'}</header><ol>${q.map(x=>`<li><svg viewBox="-98 -98 196 196">${face(x.h,x.m)}</svg><p>${ans?say(x.h,x.m,lv):lv?'':'<i></i>じ'}${!ans&&lv?(lv==1?'<i class="l"></i>':'<i></i>じ<i></i>ふん'):''}</p></li>`).join('')}</ol><footer>${ans?'':'まちがえた 時の 考え方と、画面で できる 練習: '}kagiho.noctapps.com/tokei　カギホー</footer></section>`;
  $('paper').innerHTML=pg(0)+pg(1)}
 const lvl=()=>{$('plv').textContent='いまの段階: '+LN[lv]};
 $('print').onclick=()=>{const k=last;sheet();last=k;window.print()};
